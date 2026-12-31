@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/amissafari/palletizer-102",
   "description": "Modular generic service: palletizer for the course 102",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
